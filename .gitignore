@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+
+# Build and Output
+dist/
+build/
+out/
+bin/
+obj/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Environment and Secrets
+.env
+.env.local
+.env.*.local
+
+# Logs and Temporary Files
+*.log
+tmp/
+temp/
